@@ -686,6 +686,9 @@
   },
   "4h": {
    "alerted": {
+    "ONDO": "lower",
+    "STRK": "upper",
+    "USELESS": "upper",
     "VVV": "upper"
    },
    "closes": {
